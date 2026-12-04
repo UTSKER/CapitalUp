@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ret-01",
+    "category": "orders",
+    "difficulty": "easy",
+    "question": "What is the difference between a Market Order and a Limit Order on CapitalUp?",
+    "expected_documents": ["order.md"],
+    "expected_keywords": ["market", "limit", "price", "execution"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-02",
+    "category": "orders",
+    "difficulty": "hard",
+    "question": "Why does the platform reject a BUY Limit Order if my limit price is set higher than the current market price?",
+    "expected_documents": ["order.md"],
+    "expected_keywords": ["limit", "buy", "price", "market"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-03",
+    "category": "orders",
+    "difficulty": "hard",
+    "question": "How does an OCO (One-Cancels-the-Other) order automatically cancel the linked stop-loss leg when the take-profit target hits?",
+    "expected_documents": ["order.md"],
+    "expected_keywords": ["OCO", "stop", "limit", "cancel"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-04",
+    "category": "risk",
+    "difficulty": "medium",
+    "question": "What are the max order value and max quantity limits enforced by the risk control engine?",
+    "expected_documents": ["admin.md", "portfolio.md", "order.md"],
+    "expected_keywords": ["risk", "limit", "quantity", "order"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-05",
+    "category": "risk",
+    "difficulty": "hard",
+    "question": "Why is my order rejected with 'Limit price must be within ±25% of current price' even when I have sufficient balance?",
+    "expected_documents": ["order.md", "stockdata.md"],
+    "expected_keywords": ["25%", "price", "band", "limit"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-06",
+    "category": "kyc",
+    "difficulty": "easy",
+    "question": "What specific documents and details are required to complete KYC verification?",
+    "expected_documents": ["profile.md"],
+    "expected_keywords": ["KYC", "PAN", "bank", "verification"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-07",
+    "category": "kyc",
+    "difficulty": "medium",
+    "question": "Can I trade stocks or withdraw funds if my KYC status is currently PENDING or REJECTED?",
+    "expected_documents": ["profile.md", "admin.md"],
+    "expected_keywords": ["KYC", "PENDING", "REJECTED", "withdraw"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-08",
+    "category": "portfolio",
+    "difficulty": "medium",
+    "question": "How is the weighted average buy price and unrealized P&L calculated for stock holdings?",
+    "expected_documents": ["portfolio.md"],
+    "expected_keywords": ["average", "buy", "price", "holdings"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-09",
+    "category": "portfolio",
+    "difficulty": "hard",
+    "question": "What happens if I try to execute a SELL market order for 50 shares of TCS when I only hold 20 shares in my portfolio?",
+    "expected_documents": ["portfolio.md", "order.md"],
+    "expected_keywords": ["sell", "holdings", "shares", "insufficient"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-10",
+    "category": "market_data",
+    "difficulty": "easy",
+    "question": "What are the active Indian stock exchange trading hours on CapitalUp?",
+    "expected_documents": ["stockdata.md"],
+    "expected_keywords": ["market", "hours", "IST", "trading"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-11",
+    "category": "market_data",
+    "difficulty": "medium",
+    "question": "What happens to pending DAY limit orders and stop orders after market close at 3:30 PM IST?",
+    "expected_documents": ["order.md", "stockdata.md"],
+    "expected_keywords": ["DAY", "close", "3:30", "pending"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  },
+  {
+    "id": "ret-12",
+    "category": "portfolio",
+    "difficulty": "medium",
+    "question": "If I sell all my shares of a stock, does it stay in my active holdings list or get deleted from my portfolio?",
+    "expected_documents": ["portfolio.md"],
+    "expected_keywords": ["sell", "holdings", "portfolio", "shares"],
+    "min_recall": 0.9,
+    "min_precision": 0.9
+  }
+]

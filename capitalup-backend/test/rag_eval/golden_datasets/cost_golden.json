@@ -1,0 +1,56 @@
+[
+  {
+    "id": "cost-01",
+    "category": "greeting_fast_path",
+    "question": "Hi, how are you?",
+    "cacheable": false,
+    "max_input_tokens": 250,
+    "max_output_tokens": 60,
+    "max_cost_usd": 0.0002
+  },
+  {
+    "id": "cost-02",
+    "category": "standard_rag",
+    "question": "What is the difference between a Market Order and a Limit Order on CapitalUp?",
+    "cacheable": true,
+    "max_input_tokens": 1200,
+    "max_output_tokens": 180,
+    "max_cost_usd": 0.001
+  },
+  {
+    "id": "cost-03",
+    "category": "standard_rag_repeat_cached",
+    "question": "What is the difference between a Market Order and a Limit Order on CapitalUp?",
+    "cacheable": true,
+    "max_input_tokens": 1200,
+    "max_output_tokens": 180,
+    "max_cost_usd": 0.0001
+  },
+  {
+    "id": "cost-04",
+    "category": "multi_doc_rag",
+    "question": "Why is my order rejected with 'Limit price must be within ±25% of current price' even when I have sufficient balance?",
+    "cacheable": true,
+    "max_input_tokens": 1500,
+    "max_output_tokens": 200,
+    "max_cost_usd": 0.0012
+  },
+  {
+    "id": "cost-05",
+    "category": "kyc_rag",
+    "question": "What specific documents and details are required to complete KYC verification?",
+    "cacheable": true,
+    "max_input_tokens": 1200,
+    "max_output_tokens": 180,
+    "max_cost_usd": 0.001
+  },
+  {
+    "id": "cost-06",
+    "category": "portfolio_rag",
+    "question": "How is the weighted average buy price and unrealized P&L calculated for stock holdings?",
+    "cacheable": true,
+    "max_input_tokens": 1300,
+    "max_output_tokens": 180,
+    "max_cost_usd": 0.001
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "triad-01",
+    "category": "orders",
+    "question": "What is the difference between a Market Order and a Limit Order on CapitalUp?",
+    "expected_documents": ["order.md"],
+    "expected_answer": "A Market Order executes immediately at the best available current market price, whereas a Limit Order executes only at your specified limit price or better.",
+    "key_facts": [
+      "Market order executes immediately at current available price",
+      "Limit order executes at specified price or better"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-02",
+    "category": "orders",
+    "question": "How does an OCO (One-Cancels-the-Other) order work on CapitalUp?",
+    "expected_documents": ["order.md"],
+    "expected_answer": "An OCO order pairs a profit-taking Limit order with a loss-mitigating Stop order; when one leg executes, the other linked leg is automatically cancelled.",
+    "key_facts": [
+      "Pairs a limit order with a stop order",
+      "Execution of one leg automatically cancels the other"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-03",
+    "category": "risk",
+    "question": "Why would my limit order be rejected for a ±25% price band violation?",
+    "expected_documents": ["order.md", "stockdata.md"],
+    "expected_answer": "The pre-trade risk engine enforces a ±25% price collar around the current market price to prevent erroneous or fat-finger orders, rejecting any limit price outside that band.",
+    "key_facts": [
+      "Pre-trade risk engine enforces ±25% price band",
+      "Orders outside ±25% of current price are rejected"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-04",
+    "category": "kyc",
+    "question": "What details are needed to complete KYC verification on CapitalUp?",
+    "expected_documents": ["profile.md"],
+    "expected_answer": "Users must provide valid PAN card details, identity/address verification, and linked bank account details to complete KYC verification.",
+    "key_facts": [
+      "PAN details required",
+      "Bank account details required"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-05",
+    "category": "portfolio",
+    "question": "How is unrealized P&L calculated for my stock holdings?",
+    "expected_documents": ["portfolio.md"],
+    "expected_answer": "Unrealized P&L is calculated from the difference between the current market price and your weighted average buy price multiplied by the held quantity.",
+    "key_facts": [
+      "Uses current price minus average buy price",
+      "Multiplied by held share quantity"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-06",
+    "category": "portfolio",
+    "question": "What happens if I try to sell more shares than I currently hold?",
+    "expected_documents": ["portfolio.md", "order.md"],
+    "expected_answer": "The pre-trade risk engine checks your unreserved holdings and rejects the sell order due to insufficient share quantity.",
+    "key_facts": [
+      "Risk engine validates unreserved holdings",
+      "Order is rejected for insufficient shares"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-07",
+    "category": "market_data",
+    "question": "What are the regular Indian stock market trading hours supported on CapitalUp?",
+    "expected_documents": ["stockdata.md"],
+    "expected_answer": "Regular Indian equity trading hours are 9:15 AM to 3:30 PM IST on trading days (Monday through Friday, excluding exchange holidays).",
+    "key_facts": [
+      "9:15 AM to 3:30 PM IST",
+      "Monday to Friday excluding holidays"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  },
+  {
+    "id": "triad-08",
+    "category": "orders",
+    "question": "What does an IOC (Immediate-Or-Cancel) order do if only part of the quantity can be filled?",
+    "expected_documents": ["order.md"],
+    "expected_answer": "An IOC order fills as much quantity as possible immediately at the limit price or better and cancels any unfilled remainder without resting on the order book.",
+    "key_facts": [
+      "Fills available quantity immediately",
+      "Cancels unfilled remainder without resting on book"
+    ],
+    "thresholds": {
+      "context_relevance": 0.9,
+      "groundedness": 0.9,
+      "answer_relevance": 0.9
+    }
+  }
+]

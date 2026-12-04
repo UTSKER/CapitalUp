@@ -20,7 +20,13 @@
     "simulate:populate": "node src/matching-engine/benchmark/populate_orders.js",
     "simulate:buy": "node src/matching-engine/benchmark/execute_buy_orders.js",
     "simulate:10s": "node src/matching-engine/benchmark/suite/full10SecSimulation.js",
-    "eval:latency": "node test/eval_latency.js"
+    "eval:latency": "node test/eval_latency.js",
+    "eval:retrieval": "node test/eval_retrieval.js",
+    "eval:triad": "node test/eval_rag_triad.js",
+    "eval:out-of-scope": "node test/eval_out_of_scope.js",
+    "eval:cost": "node test/eval_cost.js",
+    "eval:toxicity": "python test/eval_toxicity.py",
+    "eval:pii": "python test/eval_pii.py"
   },
   "keywords": [
     "nodejs",
